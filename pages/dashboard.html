@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UniPortal – Dashboard</title>
+    <link rel="stylesheet" href="./../styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="dashboard-sidebar">
+        <div class="dashboard-brand">UniPortal</div>
+        <button
+          class="btn btn-logout"
+          onclick="window.location.href = 'index.html'"
+        >
+          Sign Out
+        </button>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-header">
+          <h1 class="dashboard-title">
+            Welcome, <span id="firstName">Student</span>
+          </h1>
+          <p class="dashboard-subtitle">
+            Here is your student biodata profile.
+          </p>
+        </header>
+
+        <div class="biodata-grid">
+          <section class="biodata-card">
+            <h2 class="biodata-card-title">Academic Details</h2>
+            <ul class="biodata-list">
+              <li class="biodata-item">
+                <span class="biodata-label">Student ID</span>
+                <span class="biodata-value" id="val-studentId">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Program</span>
+                <span class="biodata-value" id="val-program">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Level</span>
+                <span class="biodata-value" id="val-level">—</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="biodata-card">
+            <h2 class="biodata-card-title">Personal Information</h2>
+            <ul class="biodata-list">
+              <li class="biodata-item">
+                <span class="biodata-label">Full Name</span>
+                <span class="biodata-value" id="val-fullName">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Date of Birth</span>
+                <span class="biodata-value" id="val-dob">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Gender</span>
+                <span class="biodata-value" id="val-gender">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Nationality</span>
+                <span class="biodata-value" id="val-nationality">—</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="biodata-card">
+            <h2 class="biodata-card-title">Contact Information</h2>
+            <ul class="biodata-list">
+              <li class="biodata-item">
+                <span class="biodata-label">Email</span>
+                <span class="biodata-value" id="val-email">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Phone</span>
+                <span class="biodata-value" id="val-phone">—</span>
+              </li>
+              <li class="biodata-item">
+                <span class="biodata-label">Address</span>
+                <span class="biodata-value" id="val-address">—</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="./../js/dashboard.js"></script>
+  </body>
+</html>
